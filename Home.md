@@ -1,0 +1,1 @@
+Al prugrama ba da cuan at deixen diners per saber u i k no te fasin la pua
